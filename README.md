@@ -13,8 +13,9 @@ Estudio 4º de Ingeniería Informática en la UCAM y trabajo como desarrollador 
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | **[BookVip](https://www.bookvip.me)** | Reservas de citas para barberías, uñas, tatuaje y estética. Suscripciones con Stripe en producción. | Next.js · Supabase · Stripe · Resend |
+| **[vipcode](https://github.com/PabloVip/vipcode)** | Agente de programación para la terminal que solo usa IAs gratuitas y salta a otro proveedor cuando uno se agota. Publicado en [npm](https://www.npmjs.com/package/vipcode). | TypeScript · Node.js · Ink · MCP |
 | **[TuneVIP](https://tunevip.net)** | El público escanea un QR y pide canciones al DJ desde el móvil. | Next.js · Supabase · Cloudflare · Sentry |
-| **[RutaVital](https://github.com/PabloVip/RutaVital-Telefonica)** | Rutas para ambulancias y policía según el tráfico. 1º de la UCAM y finalista nacional en Líderes Digitales. | Cátedras Telefónica |
+| **[RutaVital](https://github.com/PabloVip/RutaVital-Telefonica)** | Rutas para ambulancias y policía según el tráfico. 1º de la UCAM y finalista nacional en Líderes Digitales; la final en Madrid, próximamente. | Cátedras Telefónica |
 | **[Panel DJ](https://github.com/PabloVip/panel-dj)** | Gestor de bolos: calendario, cobros, estadísticas y calendario para el móvil. | Next.js · TypeScript · Supabase |
 
 #### Stack
